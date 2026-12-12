@@ -6,6 +6,8 @@ The project combines custom hardware and firmware into a standalone wireless con
 
 A Python listener is included for the receiving side. Commands sent by the RatSP32 are received by the listener and mapped to actions on the computer.
 
+![IRL photo of the RATSP32](./foto1.jpeg)
+
 ## Features
 
 - ESP32-based wireless controller
